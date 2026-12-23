@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="Rishabh Kushwaha — Junior Frontend Developer" width="100%">
+  <img src="./assets/header-motion.svg" alt="Rishabh Kushwaha — Junior Frontend Developer" width="100%">
 </p>
 
 <p align="center">
