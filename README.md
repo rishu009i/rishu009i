@@ -27,12 +27,18 @@ I'm a B.Tech Computer Science and Engineering graduate based in Noida, India, wi
 | Databases & APIs | `MongoDB (familiarity)` `Frontend REST API integration` |
 | Learning goals | `Spring Boot` `MySQL` `Hibernate / JPA` |
 
-## 🚀 Featured projects
+## 🎬 Featured projects
+
+_Select a visual card to open the live project._
+
+<p align="center"><a href="https://rishabh-portfolio-cyan.vercel.app/"><img src="./assets/portfolio-showcase.svg" alt="Project 01: The Developer Series — cinematic interactive portfolio" width="100%"></a></p>
 
 ### [Rishabh — The Developer Series](https://rishabh-portfolio-cyan.vercel.app/)
 A cinematic personal portfolio with a viewer-profile selector, responsive episode navigation, interactive skills and CSS 3D animation.
 
 [**Explore live**](https://rishabh-portfolio-cyan.vercel.app/) · [Source code](https://github.com/rishu009i/Rishabh-portfolio)
+
+<p align="center"><a href="https://rishabh-portfolio-cyan.vercel.app/shop-demo.html"><img src="./assets/shop-showcase.svg" alt="Project 02: Shop UI — responsive e-commerce frontend" width="100%"></a></p>
 
 ### [Shop UI](https://github.com/rishu009i/shop-ui)
 Responsive e-commerce frontend with an adaptive product grid, category navigation and automatic/manual image carousel. Built using HTML, CSS and JavaScript.
